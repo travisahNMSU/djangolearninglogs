@@ -1,6 +1,6 @@
 applications:
   mysite:
-    type: python:3.11
+    type: python:3.12
 
     build:
       flavor: none
