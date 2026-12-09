@@ -1,4 +1,7 @@
-.input-group > .form-control:focus,
-.input-group > .form-select:focus {
-  z-index: 5;
+.form-control:focus,
+.form-select:focus {
+  box-shadow: none;
+  outline: 33px solid rgba(0, 255, 0, 1);
+  outline-offset: 0px;
+  border-color: #ffffff;
 }
