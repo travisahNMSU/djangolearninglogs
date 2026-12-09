@@ -1,0 +1,7 @@
+.form-control:focus,
+.form-select:focus {
+  box-shadow: none;
+  outline: 3px solid rgba(0, 0, 0, 1);
+  outline-offset: 0px;
+  border-color: #ffffff;
+}
