@@ -7,3 +7,4 @@ sqlparse==0.6.1
 style==1.1.0
 tzdata==2026.6
 update==0.0.1
+whitenoise==6.12.0
