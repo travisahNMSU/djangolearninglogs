@@ -141,7 +141,7 @@ MAILERS = {
 LOGIN_REDIRECT_URL = 'learning_logs:index'
 LOGOUT_REDIRECT_URL = 'learning_logs:index'
 LOGIN_URL = 'accounts:login'
-STATIC_ROOT = [BASE_DIR / 'static']
+STATIC_ROOT = [BASE_DIR / 'collectstatic']
 
 STATICFILES_DIRS = [
     BASE_DIR / "static",
@@ -161,7 +161,7 @@ if os.getenv('PLATFORM_APPLICATION_NAME') is not None:
     DEBUG = False
 
     if os.getenv('PLATFORM_APP_DIR') is not None:
-        STATIC_ROOT = os.path.join(os.getenv('PLATFORM_APP_DIR'), 'static')
+        STATIC_ROOT = os.path.join(os.getenv('PLATFORM_APP_DIR'), 'collectstatic')
 
     if os.getenv('PLATFORM_PROJECT_ENTROPY') is not None:
         SECRET_KEY = os.getenv('PLATFORM_PROJECT_ENTROPY')
