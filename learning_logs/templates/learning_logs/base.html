@@ -1,12 +1,6 @@
 <!doctype html>
 <html lang="en">
-.form-control:focus,
-.form-select:focus {
-  box-shadow: none;
-  outline: 3px solid rgba(13, 110, 253, 0.45);
-  outline-offset: 0px;
-  border-color: #86b7fe;
-}
+{% load static %}
 <head>
     <meta charset="utf-8">
     <meta name=""viewport" content=""width=device-width, initial-scale=1">
@@ -15,6 +9,7 @@
     {% load django_bootstrap5 %}
     {% bootstrap_css %}
     {% bootstrap_javascript %}
+	<link rel="stylesheet" href="{% static 'css/custom.css' %}">
 </head>
 <body>
     <nav class="navbar navbar-expand-md navbar-light bg-light mb-4 border">
