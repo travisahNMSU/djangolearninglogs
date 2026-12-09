@@ -1,0 +1,3 @@
+# Requirements for live project.
+gunicorn==27.0.1
+mysqlclient==2.3.2

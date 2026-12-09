@@ -38,6 +38,7 @@ INSTALLED_APPS = [
 
     # Third party apps.
     'django_bootstrap5',
+    'whitenoise.runserver_nostatic',
 
     # Default djano apps.
     "django.contrib.admin",
@@ -139,6 +140,13 @@ MAILERS = {
 LOGIN_REDIRECT_URL = 'learning_logs:index'
 LOGOUT_REDIRECT_URL = 'learning_logs:index'
 LOGIN_URL = 'accounts:login'
+
+STORAGES = {
+    # ...
+    "staticfiles": {
+        "BACKEND": "whitenoise.storage.CompressedManifestStaticFilesStorage",
+    },
+}
 
 # Upsun Cloud production settings
 if os.getenv('PLATFORM_APPLICATION_NAME') is not None:
